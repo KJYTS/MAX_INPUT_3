@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 155.001 201.971" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2085666689">
+<path id="Rectangle 240654582" d="M4.92793 83.7033C6.549 44.7979 38.5611 14.0918 77.5004 14.0918C116.44 14.0918 148.452 44.7979 150.073 83.7034L151.774 124.538C153.534 166.771 119.77 201.971 77.5004 201.971C35.2303 201.971 1.46677 166.771 3.2265 124.538L4.92793 83.7033Z" fill="var(--fill-0, #FFE682)"/>
+<g id="Group 2085666717">
+<ellipse id="Ellipse 4781" cx="5.50001" cy="3.50001" rx="5.50001" ry="3.50001" transform="matrix(0.797452 -0.603383 0.603384 0.797451 48.9996 84.728)" fill="var(--fill-0, black)"/>
+<ellipse id="Ellipse 4782" cx="5.50001" cy="3.50001" rx="5.50001" ry="3.50001" transform="matrix(-0.797452 -0.603383 -0.603384 0.797451 106.717 84.7319)" fill="var(--fill-0, black)"/>
+</g>
+<rect id="Rectangle 240654583" width="23.4849" height="23.4849" transform="matrix(0.707108 -0.707106 0.707108 0.707106 61.068 104.284)" fill="var(--fill-0, #D77F46)"/>
+<path id="Rectangle 240654584" d="M61.068 104.284L77.6744 87.6776L94.2807 104.284L77.6744 111.163L61.068 104.284Z" fill="var(--fill-0, #FD9B5C)"/>
+<rect id="Rectangle 240654585" x="73.5916" y="0.000721402" width="7.82831" height="26.6162" rx="3.91415" fill="var(--fill-0, #FFE682)"/>
+<rect id="Rectangle 240654586" width="7.82831" height="26.6162" rx="3.91415" transform="matrix(0.939693 -0.342019 0.342021 0.939692 61.068 2.67786)" fill="var(--fill-0, #FFE682)"/>
+<rect id="Rectangle 240654587" width="7.82831" height="26.6162" rx="3.91415" transform="matrix(0.939693 0.342019 0.342021 -0.939692 77.5009 25.011)" fill="var(--fill-0, #FFE682)"/>
+</g>
+</svg>
